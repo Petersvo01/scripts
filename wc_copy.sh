@@ -18,7 +18,7 @@ module --quiet purge 		#this resets the module environment, always good to start
 
 ## DO SOMETHING
 ##ACCEPT argument
-Filename=$1
+FILENAME=$1
 
 ## Make a directory in the directory from WHERE you submitted the script. $SUBMITDIR is replaced by the location from where you submit the script
 mkdir -p $SUBMITDIR/result      #create a results directory
